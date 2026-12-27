@@ -15,7 +15,7 @@ const SERVICES = [
 export default function Services({ t }: { t: Copy }) {
   const s = t.services;
   return (
-    <section className="services ambient" id={t.ids.services}>
+    <section className="services" id={t.ids.services}>
       <div className="wrap">
         <div className="head">
           <h2>{s.h2a} <span className="dim">{s.h2b}</span></h2>

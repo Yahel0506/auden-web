@@ -3,7 +3,7 @@ import type { Copy } from '@/lib/copy';
 export default function Library({ t }: { t: Copy }) {
   const l = t.library;
   return (
-    <section className="ambient" id={t.ids.library} style={{paddingTop: 60}}>
+    <section id={t.ids.library} style={{paddingTop: 60}}>
       <div className="wrap">
         <div className="head">
           <h2>{l.h2a} <span className="dim">{l.h2b}</span></h2>

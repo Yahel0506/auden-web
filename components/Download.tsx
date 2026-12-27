@@ -10,7 +10,7 @@ export default function Download({ t }: { t: Copy }) {
   const d = t.download;
   const { mac, linux } = d.desktop;
   return (
-    <section className="download ambient" id={t.ids.download}>
+    <section className="download" id={t.ids.download}>
       <div className="wrap">
         <div className="orbwrap"><canvas data-orb="bright" aria-hidden="true" /></div>
         <h2>{d.h2}</h2>
