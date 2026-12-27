@@ -81,8 +81,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero{position:relative;isolation:isolate;padding-block:40px 0;overflow:clip}
 .hero .wash{position:absolute;inset:-10% -10% auto;height:1100px;z-index:-2;pointer-events:none;background-size:cover;background-position:center 30%;opacity:.55;transform:scale(1.2);will-change:transform}
 .hero .wash-fade{position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(120% 70% at 50% 0%,transparent 0%,rgba(0,0,0,.35) 50%,#000 88%),linear-gradient(180deg,transparent 60%,#000 92%)}
-.hero .ctas{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:44px}
-.hero .ctas .pill{padding:15px 26px;font-size:17px}
+/* both buttons take the size of the longer one */
+.hero .ctas{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px;width:max-content;max-width:100%;margin:44px auto 0}
+.hero .ctas .pill{justify-content:center;padding:15px 26px;font-size:17px}
+@media (max-width:560px){.hero .ctas{grid-auto-flow:row;grid-auto-rows:1fr}}
 
 /* ---------- Galaxy mockup ---------- */
 .phone{--w:280px;position:relative;width:var(--w);max-width:100%;flex:none;padding:calc(var(--w)*.026);border-radius:calc(var(--w)*.13);
