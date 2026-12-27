@@ -154,6 +154,7 @@ section{padding-block:140px}
 .dj-banner p{position:absolute;left:calc(var(--u)*20);right:calc(var(--u)*20);bottom:calc(var(--u)*20);font-size:calc(var(--u)*24);font-weight:800;line-height:1.25;letter-spacing:-.02em;color:#fff}
 .dj-banner span{display:inline-block;opacity:0;transform:translateY(calc(var(--u)*10));transition:opacity .35s ease-out,transform .35s ease-out}
 .dj-banner span.in{opacity:1;transform:none}
+.dj .head{max-width:1100px}
 .dj .visual{display:flex;justify-content:center;margin-top:72px;perspective:1200px}
 @media (max-width:700px){.dj-banner{margin-top:40px}.dj .visual{margin-top:48px}}
 

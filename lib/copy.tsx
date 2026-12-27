@@ -61,7 +61,7 @@ const es = {
   dj: {
     h2a: 'Tu propio DJ.',
     h2b: 'Para cuando no sabes qué poner',
-    alt: 'Pantalla de Auden DJ hablando en español',
+    alt: 'Pantalla de Auden DJ mientras habla',
   },
   lyrics: {
     h2a: 'Cada palabra,',

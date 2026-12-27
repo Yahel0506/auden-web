@@ -21,8 +21,8 @@ const BLOB_ALPHA = 0.85;
 const ANCHORS = [[0.2, 0.25], [0.8, 0.2], [0.75, 0.8], [0.25, 0.75]];
 const SPEEDS = [1, -0.7, 0.85, -1.15];
 const FADE = bezier(0.4, 0, 0.2, 1);
-/** The mesh has no detail: it is drawn this wide and stretched by the browser. */
-const MESH_WIDTH = 240;
+/** The mesh has no detail: it is drawn this wide and stretched by the browser (much less, and the dither shows). */
+const MESH_WIDTH = 640;
 
 /** The app's `tuned()` (richer, never pale) or, with `dim`, the near-black it lays under the blobs. */
 function tune(hex: string, dim = false): Vec3 {
