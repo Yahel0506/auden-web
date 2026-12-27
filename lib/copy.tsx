@@ -5,10 +5,8 @@ import type { ReactNode } from 'react';
 export type Lang = 'es' | 'en';
 
 const BITCHORD = 'https://github.com/kushagrasinghx/BitChord';
-const BITCHORD_DEV = 'https://github.com/kushagrasinghx';
 
 const bitchord = <a href={BITCHORD} target="_blank" rel="noopener">BitChord</a>;
-const bitchordDev = <a href={BITCHORD_DEV} target="_blank" rel="noopener">kushagrasinghx</a>;
 
 const es = {
   lang: 'es' as Lang,
@@ -17,24 +15,17 @@ const es = {
     description:
       'Auden es un reproductor para Android que junta YouTube Music, las bibliotecas de otros servicios y los archivos de tu teléfono. Fork de BitChord.',
   },
-  ids: { fork: 'fork', dj: 'dj', lyrics: 'letras', library: 'biblioteca', download: 'descargar', services: 'servicios' },
+  ids: { credits: 'creditos', dj: 'dj', lyrics: 'letras', library: 'biblioteca', download: 'descargar', services: 'servicios' },
   nav: {
     label: 'Principal',
     logo: 'Auden, inicio',
     services: 'Servicios',
-    fork: 'Fork de BitChord',
     lyrics: 'Letras',
     library: 'Biblioteca',
+    credits: 'Fork de BitChord',
     download: 'Descargar',
   },
   hero: {
-    h1a: 'Streaming y local.',
-    h1b: 'Por fin juntos.',
-    lede: (
-      <>Pon cualquier canción de YouTube Music, trae tu biblioteca de otros servicios y suma los archivos que ya tienes, todo en la misma app. Lo que armas aquí se queda en tu teléfono, sin necesidad de una cuenta. Es un fork de {bitchord}, libre y de código abierto.</>
-    ),
-    apk: 'Descargar APK',
-    source: 'Código fuente',
     stage: 'Capturas de Auden en teléfonos Samsung Galaxy',
     altLeft: 'Reproductor con la portada a pantalla completa',
     altMid: 'Inicio de Auden con Top Picks y el DJ',
@@ -48,24 +39,12 @@ const es = {
     items: { ytm: 'Me gusta, playlists, álbumes y artistas', spotify: 'Me gusta, playlists, álbumes y artistas', apple: 'Biblioteca, playlists, álbumes y artistas', tidal: 'Favoritos, playlists, álbumes y artistas' },
     more: ['Enlaces de Spotify y Deezer', 'Archivos M3U, M3U8 y XSPF', 'Copias de Auden en JSON', 'La música de tu teléfono'],
   },
-  fork: {
-    h2a: 'Un fork,',
-    h2b: 'con orgullo.',
-    lede: (
-      <>Auden es un fork de {bitchord}, el proyecto que creó {bitchordDev}. BitChord puso el encanto: todo YouTube Music, un diseño al estilo Apple Music y letras que se sincronizan palabra por palabra. Auden pone orden en tu música propia: <b>una biblioteca de verdad</b>, <b>descargas en carpetas</b>, playlists sin cuenta y <b>un DJ</b> que arma sets con lo que escuchas.</>
+  credits: {
+    heading: 'Créditos',
+    logo: 'Logo de BitChord',
+    text: (
+      <>Auden es un fork de <b>BitChord</b>, el proyecto de kushagrasinghx.</>
     ),
-    bitchordIcon: 'Icono de BitChord',
-    bitchordNote: 'El proyecto original. Reproductor, letras y streaming.',
-    audenIcon: 'Icono de Auden',
-    audenNote: 'Este fork. Todo lo anterior, más lo de abajo.',
-    adds: [
-      { title: 'Tu música, traída', text: 'YouTube Music, Spotify, Apple Music y Tidal' },
-      { title: 'Playlists locales', text: 'Sin iniciar sesión en nada' },
-      { title: 'Perfil propio', text: 'Tu nombre y tu foto, en tu teléfono' },
-      { title: 'Letras por canción', text: 'Proveedor y desfase a tu elección' },
-      { title: 'Descargas ordenadas', text: 'Con etiquetas, portada y letra' },
-      { title: 'Auden DJ', text: 'Sets con voz que entienden lo que pides' },
-    ],
   },
   tour: {
     label: 'Recorrido por la app',
@@ -129,16 +108,36 @@ const es = {
   },
   download: {
     h2: 'Llévatelo.',
-    lede: 'Siempre la última versión publicada, firmada y directa desde GitHub Releases. Después, la app te avisa sola cuando sale otra.',
-    button: 'Descargar para Android',
-    buttonNote: 'Última versión · APK universal',
-    variants: [
-      { name: 'arm64-v8a', text: 'La mayoría de teléfonos actuales, más ligero' },
+    lede: 'Siempre la última versión publicada, directa desde GitHub Releases. Después, la app te avisa sola cuando sale otra.',
+    android: [
+      { name: 'APK universal', text: 'Para cualquier teléfono o tablet' },
       { name: 'Android TV', text: 'Para Google TV y Android TV' },
       { name: 'Wear OS', text: 'Para el reloj' },
-      { name: 'Todas las versiones', text: 'Notas de la versión, armeabi-v7a y x86_64' },
     ],
-    note: 'Para instalarlo, activa «Instalar apps desconocidas» en la app con la que lo descargues. Los hashes SHA-256 de cada archivo están en la página de la versión en GitHub.',
+    desktop: {
+      windows: 'Instalador de 64 bits',
+      mac: {
+        note: 'Apple silicon o Intel',
+        title: 'Auden para MacOS',
+        message: 'Elige según el procesador de tu Mac.',
+        options: [
+          { name: 'Apple silicon', text: 'M1 o posterior · .dmg' },
+          { name: 'Intel', text: 'Procesador Intel · .dmg' },
+        ],
+      },
+      linux: {
+        note: 'Elige tu paquete',
+        title: 'Auden para Linux',
+        message: 'Elige el paquete de tu distribución. Todos son de 64 bits.',
+        options: [
+          { name: '.deb', text: 'Debian, Ubuntu, Linux Mint' },
+          { name: '.rpm', text: 'Fedora, openSUSE' },
+          { name: '.AppImage', text: 'Cualquier distribución' },
+        ],
+      },
+    },
+    cancel: 'Cancelar',
+    note: 'Para instalar el APK, activa «Instalar apps desconocidas» en la app con la que lo descargues. Auden Desktop está en beta y todavía no va firmado, así que Windows y MacOS te piden confirmar la primera vez. Los hashes SHA-256 están en la página de cada versión en GitHub.',
   },
   footer: {
     legal: 'Auden es un cliente de terceros, independiente y hecho por la comunidad. No está afiliado, respaldado ni conectado con Google, YouTube, YouTube Music ni Spotify. Úsalo bajo tu propio criterio.',
@@ -171,24 +170,17 @@ const en: Copy = {
     description:
       'Auden is an Android music player that brings YouTube Music, your libraries from other services and the files on your phone together in one app. A fork of BitChord.',
   },
-  ids: { fork: 'fork', dj: 'dj', lyrics: 'lyrics', library: 'library', download: 'download', services: 'services' },
+  ids: { credits: 'credits', dj: 'dj', lyrics: 'lyrics', library: 'library', download: 'download', services: 'services' },
   nav: {
     label: 'Main',
     logo: 'Auden, home',
     services: 'Services',
-    fork: 'BitChord fork',
     lyrics: 'Lyrics',
     library: 'Library',
+    credits: 'BitChord fork',
     download: 'Download',
   },
   hero: {
-    h1a: 'Streaming and local music.',
-    h1b: 'Finally together.',
-    lede: (
-      <>Play anything from YouTube Music, bring in your library from other services and add the files you already own, all in one app. What you build here stays on your phone, no account needed. It’s a fork of {bitchord}, free and open source.</>
-    ),
-    apk: 'Download APK',
-    source: 'Source code',
     stage: 'Auden screenshots on Samsung Galaxy phones',
     altLeft: 'Player with full-screen cover art',
     altMid: 'Auden home screen with Top Picks and the DJ',
@@ -202,24 +194,12 @@ const en: Copy = {
     items: { ytm: 'Likes, playlists, albums and artists', spotify: 'Likes, playlists, albums and artists', apple: 'Library, playlists, albums and artists', tidal: 'Favorites, playlists, albums and artists' },
     more: ['Spotify and Deezer links', 'M3U, M3U8 and XSPF files', 'Auden JSON copies', 'The music on your phone'],
   },
-  fork: {
-    h2a: 'A fork,',
-    h2b: 'and proud of it.',
-    lede: (
-      <>Auden is a fork of {bitchord}, the project created by {bitchordDev}. BitChord brought the charm: all of YouTube Music, an Apple Music–style design and lyrics synced word by word. Auden brings order to the music you own: <b>a real library</b>, <b>downloads in proper folders</b>, playlists with no account and <b>a DJ</b> that builds sets from what you listen to.</>
+  credits: {
+    heading: 'Credits',
+    logo: 'BitChord logo',
+    text: (
+      <>Auden is a fork of <b>BitChord</b>, the project by kushagrasinghx.</>
     ),
-    bitchordIcon: 'BitChord icon',
-    bitchordNote: 'The original project. Player, lyrics and streaming.',
-    audenIcon: 'Auden icon',
-    audenNote: 'This fork. Everything above, plus what’s below.',
-    adds: [
-      { title: 'Your music, brought over', text: 'YouTube Music, Spotify, Apple Music and Tidal' },
-      { title: 'Local playlists', text: 'No sign-in needed' },
-      { title: 'Your own profile', text: 'Your name and photo, on your phone' },
-      { title: 'Lyrics per song', text: 'Provider and offset, your choice' },
-      { title: 'Organized downloads', text: 'With tags, cover art and lyrics' },
-      { title: 'Auden DJ', text: 'Spoken sets that understand what you ask' },
-    ],
   },
   tour: {
     label: 'App tour',
@@ -283,16 +263,36 @@ const en: Copy = {
   },
   download: {
     h2: 'Take it with you.',
-    lede: 'Always the latest release, signed and straight from GitHub Releases. After that, the app lets you know on its own when a new one is out.',
-    button: 'Download for Android',
-    buttonNote: 'Latest version · Universal APK',
-    variants: [
-      { name: 'arm64-v8a', text: 'Most current phones, and lighter' },
+    lede: 'Always the latest release, straight from GitHub Releases. After that, the app lets you know on its own when a new one is out.',
+    android: [
+      { name: 'Universal APK', text: 'For any phone or tablet' },
       { name: 'Android TV', text: 'For Google TV and Android TV' },
       { name: 'Wear OS', text: 'For your watch' },
-      { name: 'All releases', text: 'Release notes, armeabi-v7a and x86_64' },
     ],
-    note: 'To install it, turn on “Install unknown apps” for the app you download it with. Each file’s SHA-256 hash is on the release page on GitHub.',
+    desktop: {
+      windows: '64-bit installer',
+      mac: {
+        note: 'Apple silicon or Intel',
+        title: 'Auden for MacOS',
+        message: 'Pick the one for your Mac’s processor.',
+        options: [
+          { name: 'Apple silicon', text: 'M1 or later · .dmg' },
+          { name: 'Intel', text: 'Intel processor · .dmg' },
+        ],
+      },
+      linux: {
+        note: 'Pick your package',
+        title: 'Auden for Linux',
+        message: 'Pick your distribution’s package. All of them are 64-bit.',
+        options: [
+          { name: '.deb', text: 'Debian, Ubuntu, Linux Mint' },
+          { name: '.rpm', text: 'Fedora, openSUSE' },
+          { name: '.AppImage', text: 'Any distribution' },
+        ],
+      },
+    },
+    cancel: 'Cancel',
+    note: 'To install the APK, turn on “Install unknown apps” for the app you download it with. Auden Desktop is in beta and not signed yet, so Windows and MacOS ask you to confirm the first time. The SHA-256 hashes are on each release’s page on GitHub.',
   },
   footer: {
     legal: 'Auden is an independent, community-made third-party client. It is not affiliated with, endorsed by or connected to Google, YouTube, YouTube Music or Spotify. Use it at your own discretion.',

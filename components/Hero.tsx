@@ -6,16 +6,11 @@ export default function Hero({ t }: { t: Copy }) {
   return (
     <section className="hero" style={{paddingBottom: 0}}>
       <div className="wrap">
-        <div className="logo-stage" aria-hidden="false"><LogoVideo label={h.logoAlt} /></div>
-        <h1 className="rise"><span>{h.h1a}</span><span className="dim">{h.h1b}</span></h1>
-        <div className="row">
-          <div className="rise d1">
-            <p className="lede">{h.lede}</p>
-          </div>
-          <div className="ctas rise d2">
-            <a className="pill white" href="https://github.com/Yahel0506/Auden/releases/latest/download/Auden.apk" target="_blank" rel="noopener"><svg><use href="#android" /></svg>{h.apk}</a>
-            <a className="pill glass" href="https://github.com/Yahel0506/Auden" target="_blank" rel="noopener"><svg><use href="#gh" /></svg>{h.source}</a>
-          </div>
+        <div className="logo-stage" aria-hidden="false"><LogoVideo label={h.logoAlt} /><svg className="logo-still" aria-hidden="true"><use href="#logo" /></svg></div>
+        <h1 className="sr-only">Auden</h1>
+        <div className="ctas rise">
+          <a className="pill white" href={`#${t.ids.download}`}><svg aria-hidden="true"><use href="#down" /></svg>Get Auden</a>
+          <a className="pill glass slab" href="https://github.com/Yahel0506/Auden" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#gh" /></svg>Star on GitHub</a>
         </div>
       </div>
       <div className="stage" id="stage" aria-label={h.stage}>

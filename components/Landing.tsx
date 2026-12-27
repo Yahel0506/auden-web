@@ -1,7 +1,7 @@
+import Credits from '@/components/Credits';
 import Dj from '@/components/Dj';
 import Download from '@/components/Download';
 import Footer from '@/components/Footer';
-import Fork from '@/components/Fork';
 import Hero from '@/components/Hero';
 import Icons from '@/components/Icons';
 import Interactions from '@/components/Interactions';
@@ -20,7 +20,6 @@ export default function Landing({ t }: { t: Copy }) {
       <Nav t={t} />
       <main id="top">
         <Hero t={t} />
-        <Fork t={t} />
         <Services t={t} />
         <Tour t={t} />
         <Dj t={t} />
@@ -28,6 +27,7 @@ export default function Landing({ t }: { t: Copy }) {
         <Library t={t} />
         {/* Hidden until TV, Wear OS and Web are tested; remove `hidden` in Platforms.tsx to show it. */}
         <Platforms t={t} />
+        <Credits t={t} />
         <Download t={t} />
       </main>
       <Footer t={t} />
