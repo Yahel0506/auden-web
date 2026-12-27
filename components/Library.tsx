@@ -5,7 +5,7 @@ const SHOTS = ['/img/library-clean.jpg', '/img/library-yours.jpg', '/img/library
 export default function Library({ t }: { t: Copy }) {
   const l = t.library;
   return (
-    <section id={t.ids.library} style={{paddingTop: 60}}>
+    <section id={t.ids.library} style={{paddingTop: 60, scrollMarginTop: 50}}>
       <div className="wrap">
         <div className="head">
           <h2>{l.h2a} <span className="dim">{l.h2b}</span></h2>
