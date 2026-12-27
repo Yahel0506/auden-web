@@ -31,6 +31,8 @@ const es = {
     altMid: 'Inicio de Auden con Top Picks y el DJ',
     altRight: 'Biblioteca de Auden con sus playlists y carpetas',
     logoAlt: 'Animación del logo de Auden',
+    get: 'Obtener Auden',
+    star: 'Dar estrella en GitHub',
   },
   services: {
     h2a: 'Tu música,',
@@ -186,6 +188,8 @@ const en: Copy = {
     altMid: 'Auden home screen with Top Picks and the DJ',
     altRight: 'Auden’s Library with its playlists and folders',
     logoAlt: 'The Auden logo animation',
+    get: 'Get Auden',
+    star: 'Star on GitHub',
   },
   services: {
     h2a: 'Your music,',

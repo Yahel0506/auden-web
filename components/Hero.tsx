@@ -9,8 +9,8 @@ export default function Hero({ t }: { t: Copy }) {
         <div className="logo-stage" aria-hidden="false"><LogoVideo label={h.logoAlt} /><svg className="logo-still" aria-hidden="true"><use href="#logo" /></svg></div>
         <h1 className="sr-only">Auden</h1>
         <div className="ctas rise">
-          <a className="pill white" href={`#${t.ids.download}`}><svg aria-hidden="true"><use href="#down" /></svg>Get Auden</a>
-          <a className="pill glass slab" href="https://github.com/Yahel0506/Auden" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#gh" /></svg>Star on GitHub</a>
+          <a className="pill white" href={`#${t.ids.download}`}><svg aria-hidden="true"><use href="#down" /></svg>{h.get}</a>
+          <a className="pill glass slab" href="https://github.com/Yahel0506/Auden" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#gh" /></svg>{h.star}</a>
         </div>
       </div>
       <div className="stage" id="stage" aria-label={h.stage}>
