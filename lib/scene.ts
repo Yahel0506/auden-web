@@ -2,17 +2,15 @@ import { clamp, lerp, smooth } from './util';
 
 /**
  * Scroll choreography: the hero fan stands up and opens, the tour phone stays
- * pinned and turns between chapters, and the DJ / lyrics phones move with the
- * scroll.
+ * pinned and turns between chapters, and the DJ phone moves with the scroll.
  */
 export function initScene(reduce: boolean): () => void {
   const stage = document.getElementById('stage');
   const tour = document.getElementById('tour');
   const tourPhone = document.getElementById('tour-phone');
   const djPhone = document.getElementById('dj-phone');
-  const livePhone = document.getElementById('live-phone');
   const hero = document.querySelector<HTMLElement>('.hero');
-  if (!stage || !tour || !tourPhone || !djPhone || !livePhone || !hero) return () => {};
+  if (!stage || !tour || !tourPhone || !djPhone || !hero) return () => {};
 
   const fan = [...stage.querySelectorAll<HTMLElement>('[data-fan]')];
   const tourImgs = [...tourPhone.querySelectorAll<HTMLElement>('.screen > img')];
@@ -61,12 +59,10 @@ export function initScene(reduce: boolean): () => void {
       a.style.transform = narrow ? `translateY(${d * -40}px)` : `translateY(calc(-50% + ${d * -70}px))`;
     });
 
-    // DJ and live phones turn as they pass through the viewport.
-    ([[djPhone, 16], [livePhone, 12]] as const).forEach(([el, deg]) => {
-      const b = el!.getBoundingClientRect();
-      const t = clamp((H - b.top) / (H + b.height)) * 2 - 1; // -1 entering, +1 leaving
-      el!.style.transform = reduce ? '' : `rotateY(${-t * deg}deg) rotateX(${t * 5}deg) translateY(${t * -24}px)`;
-    });
+    // The DJ phone turns as it passes through the viewport.
+    const b = djPhone!.getBoundingClientRect();
+    const t = clamp((H - b.top) / (H + b.height)) * 2 - 1; // -1 entering, +1 leaving
+    djPhone!.style.transform = reduce ? '' : `rotateY(${-t * 16}deg) rotateX(${t * 5}deg) translateY(${t * -24}px)`;
   }
 
   let ticking = false;

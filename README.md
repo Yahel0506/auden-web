@@ -25,9 +25,8 @@ Node 20 or newer.
 | `components/Interactions.tsx` | Client component that starts the animations |
 | `lib/scene.ts` | Scroll choreography: hero fan, sticky tour phone, parallax |
 | `lib/djBanner.ts` | The app's DJ banner: its mesh, its ring and its lines |
-| `lib/lyrics.ts` | The synced-lyrics panel, rebuilt from the app's `PlayerLyrics.kt` / `LyricLine.kt` constants |
 | `public/icons/` | The services' official artwork and BitChord's logo |
-| `public/img/` | App screenshots and the *Nevermind* cover used in the demo |
+| `public/img/` | App screenshots |
 
 ## Notes
 
@@ -36,6 +35,4 @@ Node 20 or newer.
 - **The glass** (`.slab` in `app/globals.css`) is the app's own material, without its refraction. The comment there says which value of `GlassMaterial.kt` each CSS value stands for.
 - **The services' logos** come from each owner's artwork and are not redrawn or recoloured: YouTube Music and Tidal from Google Play, Spotify from its [design guidelines](https://developer.spotify.com/documentation/design), Apple Music from its [identity guidelines](https://marketing.services.apple/apple-music-identity-guidelines).
 - **The platforms section is hidden** until TV, Wear OS and Web are tested. Remove `hidden` from the `<section>` in `components/Platforms.tsx` to show it.
-- The lyric word timings for *Lounge Act* are hand-placed, not from a lyrics provider. Only the opening four lines are used.
-- *Nevermind* artwork and the *Lounge Act* excerpt © Nirvana / DGC, shown as an example of the app in use.
 # auden-web

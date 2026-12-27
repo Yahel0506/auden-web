@@ -38,6 +38,3 @@ export function bezier(x1: number, y1: number, x2: number, y2: number): Easing {
     return by(u);
   };
 }
-
-/** Auden's one curve for every lyric handover: CubicBezierEasing(0.41, 0, 0.12, 0.99). */
-export const LYRIC_EASING = bezier(0.41, 0, 0.12, 0.99);

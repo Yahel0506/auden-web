@@ -12,8 +12,6 @@ img{max-width:100%}
   --fg:#f5f5f7;
   --dim:#8e8e95;
   --mute:#56575d;
-  --mint:#9fdccb; --rose:#efb2da; --sky:#9db3f0;
-  --sea:#0d5a68; --navy:#071d3d;
   --display:var(--font-inter-tight),"SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
   --mono:var(--font-geist-mono),ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   --ease:cubic-bezier(.41,0,.12,.99);
@@ -157,54 +155,6 @@ section{padding-block:140px}
 .dj .head{max-width:1100px}
 .dj .visual{display:flex;justify-content:center;margin-top:72px;perspective:1200px}
 @media (max-width:700px){.dj-banner{margin-top:40px}.dj .visual{margin-top:48px}}
-
-/* ---------- live lyrics ---------- */
-.lyrics{position:relative;isolation:isolate;overflow:clip}
-.lyrics .wash{position:absolute;inset:10% -20%;z-index:-1;background-size:cover;background-position:center;opacity:.32;-webkit-mask-image:linear-gradient(transparent,#000 30%,#000 70%,transparent);mask-image:linear-gradient(transparent,#000 30%,#000 70%,transparent)}
-.lyrics .grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:72px;align-items:center}
-.providers{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px;max-width:560px}
-.providers span{font-size:14px;padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:#cfd0d6}
-.providers span.on{background:#fff;color:#000;border-color:#fff;font-weight:600}
-.lyrics .hint{margin-top:26px;font-size:14px;color:var(--mute);max-width:520px}
-.live-wrap{display:flex;flex-direction:column;align-items:center;gap:16px;perspective:1400px}
-.live-wrap .phone{--w:min(340px,82vw)}
-@media (max-width:900px){.lyrics .grid{grid-template-columns:1fr}}
-
-/* the app's lyrics screen, laid out in dp at 411 wide and scaled to the screen */
-.app{position:absolute;left:0;top:0;width:411px;height:891px;transform-origin:0 0;transform:scale(var(--k,.69));font-family:"SF Pro Display",var(--display);color:#fff;overflow:hidden;user-select:none;-webkit-user-select:none}
-.app .bd{position:absolute;inset:-30%;background-size:cover;background-position:center;filter:brightness(.8);transform:scale(1.1)}
-.app .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,95,110,.55) 0%,rgba(6,58,90,.55) 45%,rgba(2,24,58,.82) 100%)}
-.app .sb{position:absolute;left:20px;right:20px;top:11px;display:flex;justify-content:space-between;align-items:center;font-size:14.5px;font-weight:600;letter-spacing:-.01em}
-.app .sb .bat{display:inline-flex;align-items:center;gap:6px}
-.app .sb .bat i{display:inline-block;width:27px;height:13px;border-radius:7px;background:rgba(255,255,255,.9)}
-.app .grab{position:absolute;left:50%;top:55px;width:44px;height:5px;margin-left:-22px;border-radius:3px;background:rgba(255,255,255,.4)}
-.app .art{position:absolute;left:35px;top:85px;width:61px;height:61px;border-radius:9px;box-shadow:0 6px 18px rgba(0,0,0,.35);background-size:cover}
-.app .ti{position:absolute;left:110px;top:94px;font-size:18.5px;font-weight:700;letter-spacing:-.01em;line-height:1.15}
-.app .ti small{display:block;font-size:18px;font-weight:500;color:rgba(255,255,255,.55)}
-.app .cbtn{position:absolute;top:97px;width:39px;height:39px;border-radius:50%;background:rgba(255,255,255,.14);display:grid;place-items:center}
-.app .cbtn svg{width:17px;height:17px}
-.app canvas{position:absolute;left:0;top:140px;width:411px;height:384px;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 62px,#000 300px,transparent 384px);mask-image:linear-gradient(180deg,transparent 0,#000 62px,#000 300px,transparent 384px);transition:opacity .3s;cursor:pointer}
-.app .lb{position:absolute;top:483px;width:39px;height:39px;border-radius:50%;background:rgba(255,255,255,.13);display:grid;place-items:center}
-.app .lb svg{width:19px;height:19px;opacity:.9}
-.app .credit{position:absolute;left:35px;top:538px;font-size:15.5px;font-weight:600;color:rgba(255,255,255,.72);text-decoration:underline;text-underline-offset:3px}
-.app .prog{position:absolute;left:35px;right:35px;top:574px;height:7px;border-radius:4px;background:rgba(255,255,255,.22);overflow:hidden}
-.app .prog i{display:block;height:100%;width:0;background:#fff;border-radius:4px}
-.app .times{position:absolute;left:35px;right:35px;top:589px;display:flex;justify-content:space-between;font-size:13px;font-weight:600;color:rgba(255,255,255,.55);font-variant-numeric:tabular-nums}
-.app .ctl{position:absolute;left:0;right:0;top:640px;display:flex;justify-content:space-around;padding:0 40px;align-items:center}
-.app .ctl svg{width:56px;height:46px}
-.app .ctl button{display:grid;place-items:center;width:64px;height:56px}
-.app .vol{position:absolute;left:35px;right:35px;top:726px;display:flex;align-items:center;gap:14px}
-.app .vol svg{width:15px;height:15px;opacity:.55}
-.app .vol .t{flex:1;height:7px;border-radius:4px;background:rgba(255,255,255,.22)}
-.app .vol .t i{display:block;width:13%;height:100%;border-radius:4px;background:#fff}
-.app .bot{position:absolute;left:35px;right:35px;top:760px;display:flex;justify-content:space-between;align-items:center}
-.app .bot .sq{width:40px;height:40px;border-radius:9px;background:rgba(255,255,255,.28);display:grid;place-items:center}
-.app .bot .mid{display:flex;align-items:center;height:50px;border-radius:25px;background:rgba(255,255,255,.1);width:147px}
-.app .bot .mid span{flex:1;display:grid;place-items:center}
-.app .bot .mid span + span{border-left:1px solid rgba(255,255,255,.18)}
-.app .bot svg{width:22px;height:22px}
-.app .dev{position:absolute;left:0;right:0;top:826px;text-align:center;font-size:13px;font-weight:600;color:rgba(255,255,255,.5)}
-.app .home{position:absolute;left:50%;bottom:9px;width:144px;height:5px;margin-left:-72px;border-radius:3px;background:rgba(255,255,255,.55)}
 
 /* ---------- library ---------- */
 .shots{list-style:none;margin:64px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}

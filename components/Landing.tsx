@@ -6,7 +6,6 @@ import Hero from '@/components/Hero';
 import Icons from '@/components/Icons';
 import Interactions from '@/components/Interactions';
 import Library from '@/components/Library';
-import LiveLyrics from '@/components/LiveLyrics';
 import Nav from '@/components/Nav';
 import Platforms from '@/components/Platforms';
 import Services from '@/components/Services';
@@ -23,7 +22,6 @@ export default function Landing({ t }: { t: Copy }) {
         <Services t={t} />
         <Tour t={t} />
         <Dj t={t} />
-        <LiveLyrics t={t} />
         <Library t={t} />
         {/* Hidden until TV, Wear OS and Web are tested; remove `hidden` in Platforms.tsx to show it. */}
         <Platforms t={t} />

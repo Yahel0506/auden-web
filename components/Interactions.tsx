@@ -2,7 +2,6 @@
 
 import { useEffect } from 'react';
 import { initDjBanner } from '@/lib/djBanner';
-import { initLyrics } from '@/lib/lyrics';
 import { initScene } from '@/lib/scene';
 import type { Copy } from '@/lib/copy';
 
@@ -10,7 +9,7 @@ import type { Copy } from '@/lib/copy';
 export default function Interactions({ js }: { js: Copy['js'] }) {
   useEffect(() => {
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const stops = [initScene(reduce), initDjBanner(reduce, js.djLines), initLyrics(reduce, { play: js.play, pause: js.pause })];
+    const stops = [initScene(reduce), initDjBanner(reduce, js.djLines)];
     return () => stops.forEach((stop) => stop());
   }, [js]);
   return null;

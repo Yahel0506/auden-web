@@ -8,11 +8,6 @@ export default function Icons() {
         <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" /></symbol>
         <symbol id="more" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" /></symbol>
         <symbol id="desktop" viewBox="0 0 24 24"><path d="M4 4h16a1 1 0 011 1v10a1 1 0 01-1 1H4a1 1 0 01-1-1V5a1 1 0 011-1zM8 20h8M12 16v4" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" /></symbol>
-        <symbol id="wave" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" /></symbol>
-        <symbol id="prev" viewBox="0 0 56 46"><path fill="currentColor" d="M27 8.5c0-2-2.2-3.2-3.9-2.1L3.6 19.8a3 3 0 000 4.9L23.1 38c1.7 1.1 3.9-.1 3.9-2.1zm25 0c0-2-2.2-3.2-3.9-2.1L28.6 19.8a3 3 0 000 4.9L48.1 38c1.7 1.1 3.9-.1 3.9-2.1z" /></symbol>
-        <symbol id="next" viewBox="0 0 56 46"><path fill="currentColor" d="M4 8.5c0-2 2.2-3.2 3.9-2.1l19.5 13.4a3 3 0 010 4.9L7.9 38C6.2 39.1 4 37.9 4 35.9zm25 0c0-2 2.2-3.2 3.9-2.1l19.5 13.4a3 3 0 010 4.9L32.9 38c-1.7 1.1-3.9-.1-3.9-2.1z" /></symbol>
-        <symbol id="pause" viewBox="0 0 56 46"><rect x={14} y={3} width={10} height={40} rx={3} fill="currentColor" /><rect x={32} y={3} width={10} height={40} rx={3} fill="currentColor" /></symbol>
-        <symbol id="play" viewBox="0 0 56 46"><path fill="currentColor" d="M16 6.2c0-2.3 2.5-3.7 4.5-2.5l26 16.3a3 3 0 010 5.1l-26 16.3c-2 1.2-4.5-.2-4.5-2.5z" /></symbol>
       </defs>
     </svg>
   );

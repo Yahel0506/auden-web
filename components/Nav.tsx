@@ -9,7 +9,6 @@ export default function Nav({ t }: { t: Copy }) {
           <div className="links">
             <a href={`#${t.ids.services}`}>{t.nav.services}</a>
             <a href={`#${t.ids.dj}`}>Auden DJ</a>
-            <a href={`#${t.ids.lyrics}`}>{t.nav.lyrics}</a>
             <a href={`#${t.ids.library}`}>{t.nav.library}</a>
             <a href={`#${t.ids.credits}`}>{t.nav.credits}</a>
             <a href="https://github.com/Yahel0506/Auden" target="_blank" rel="noopener">GitHub</a>

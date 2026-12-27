@@ -15,12 +15,11 @@ const es = {
     description:
       'Auden es un reproductor para Android que junta YouTube Music, las bibliotecas de otros servicios y los archivos de tu teléfono. Fork de BitChord.',
   },
-  ids: { credits: 'creditos', dj: 'dj', lyrics: 'letras', library: 'biblioteca', download: 'descargar', services: 'servicios' },
+  ids: { credits: 'creditos', dj: 'dj', library: 'biblioteca', download: 'descargar', services: 'servicios' },
   nav: {
     label: 'Principal',
     logo: 'Auden, inicio',
     services: 'Servicios',
-    lyrics: 'Letras',
     library: 'Biblioteca',
     credits: 'Fork de BitChord',
     download: 'Descargar',
@@ -62,20 +61,6 @@ const es = {
     h2a: 'Tu propio DJ.',
     h2b: 'Para cuando no sabes qué poner',
     alt: 'Pantalla de Auden DJ mientras habla',
-  },
-  lyrics: {
-    h2a: 'Cada palabra,',
-    h2b: 'a su tiempo.',
-    lede: 'El barrido avanza dentro de cada palabra, la palabra que suena se levanta un poco y las notas largas crecen letra por letra con su propio brillo. Las demás líneas se apartan con desenfoque.',
-    providers: 'Proveedores de letras',
-    hint: 'El teléfono de la derecha no es un vídeo: es el panel de letras de Auden reconstruido con sus mismas curvas y tiempos de animación. Toca una línea para saltar a ella.',
-    cover: 'Portada de Nevermind',
-    canvas: 'Letra sincronizada de Lounge Act',
-    credit: 'Letra de BetterLyrics',
-    back: 'Volver al principio',
-    pause: 'Pausar',
-    play: 'Reproducir',
-    next: 'Siguiente línea',
   },
   library: {
     h2a: 'Tus archivos, en orden.',
@@ -131,7 +116,7 @@ const es = {
   footer: {
     legal: 'Auden es un cliente de terceros, independiente y hecho por la comunidad. No está afiliado, respaldado ni conectado con Google, YouTube, YouTube Music ni Spotify. Úsalo bajo tu propio criterio.',
     credits: (
-      <>Fork de {bitchord} por kushagrasinghx. Distribuido bajo GPL-3.0. Portada de <i>Nevermind</i> y fragmento de «Lounge Act» © Nirvana / DGC, mostrados como ejemplo de uso.</>
+      <>Fork de {bitchord} por kushagrasinghx. Distribuido bajo GPL-3.0.</>
     ),
     repo: 'Repositorio',
     contribute: 'Contribuir',
@@ -140,8 +125,6 @@ const es = {
     switchTo: { label: 'English', href: '/en', lang: 'en' },
   },
   js: {
-    play: 'Reproducir',
-    pause: 'Pausar',
     /** The app's own dj_line_1 to dj_line_6. */
     djLines: [
       'Listo para escuchar',
@@ -163,12 +146,11 @@ const en: Copy = {
     description:
       'Auden is an Android music player that brings YouTube Music, your libraries from other services and the files on your phone together in one app. A fork of BitChord.',
   },
-  ids: { credits: 'credits', dj: 'dj', lyrics: 'lyrics', library: 'library', download: 'download', services: 'services' },
+  ids: { credits: 'credits', dj: 'dj', library: 'library', download: 'download', services: 'services' },
   nav: {
     label: 'Main',
     logo: 'Auden, home',
     services: 'Services',
-    lyrics: 'Lyrics',
     library: 'Library',
     credits: 'BitChord fork',
     download: 'Download',
@@ -210,20 +192,6 @@ const en: Copy = {
     h2a: 'Your own DJ.',
     h2b: 'For when you don’t know what to play',
     alt: 'Auden DJ screen, speaking out loud',
-  },
-  lyrics: {
-    h2a: 'Every word,',
-    h2b: 'right on time.',
-    lede: 'The sweep moves through each word, the word being sung lifts a little, and long notes grow letter by letter with their own glow. The other lines step back behind a blur.',
-    providers: 'Lyrics providers',
-    hint: 'The phone on the right isn’t a video: it’s Auden’s lyrics panel, rebuilt with the same curves and animation timings. Tap a line to jump to it.',
-    cover: 'Nevermind cover art',
-    canvas: 'Synced lyrics for Lounge Act',
-    credit: 'Lyrics by BetterLyrics',
-    back: 'Back to the start',
-    pause: 'Pause',
-    play: 'Play',
-    next: 'Next line',
   },
   library: {
     h2a: 'Your files, organized.',
@@ -279,7 +247,7 @@ const en: Copy = {
   footer: {
     legal: 'Auden is an independent, community-made third-party client. It is not affiliated with, endorsed by or connected to Google, YouTube, YouTube Music or Spotify. Use it at your own discretion.',
     credits: (
-      <>A fork of {bitchord} by kushagrasinghx. Distributed under GPL-3.0. Cover art of <i>Nevermind</i> and an excerpt of “Lounge Act” © Nirvana / DGC, shown as a usage example.</>
+      <>A fork of {bitchord} by kushagrasinghx. Distributed under GPL-3.0.</>
     ),
     repo: 'Repository',
     contribute: 'Contribute',
@@ -288,8 +256,6 @@ const en: Copy = {
     switchTo: { label: 'Español', href: '/', lang: 'es' },
   },
   js: {
-    play: 'Play',
-    pause: 'Pause',
     /** The app's own dj_line_1 to dj_line_6. */
     djLines: [
       'Ready to listen',
