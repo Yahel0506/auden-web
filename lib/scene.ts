@@ -2,8 +2,8 @@ import { clamp, lerp, smooth } from './util';
 
 /**
  * Scroll choreography: the hero fan stands up and opens, the tour phone stays
- * pinned and turns between chapters, and the DJ / lyrics phones and library
- * tiles move with the scroll.
+ * pinned and turns between chapters, and the DJ / lyrics phones move with the
+ * scroll.
  */
 export function initScene(reduce: boolean): () => void {
   const stage = document.getElementById('stage');
@@ -19,7 +19,6 @@ export function initScene(reduce: boolean): () => void {
   const tourArts = [...tour.querySelectorAll<HTMLElement>('.tour-copy article')];
   const tourDots = [...tour.querySelectorAll<HTMLElement>('.tour-dots i')];
   const tourGlow = tour.querySelector<HTMLElement>('.tour-glow');
-  const tiles = [...document.querySelectorAll<HTMLElement>('[data-par]')];
   const wash = hero.querySelector<HTMLElement>('.wash');
 
   function scene() {
@@ -67,11 +66,6 @@ export function initScene(reduce: boolean): () => void {
       const b = el!.getBoundingClientRect();
       const t = clamp((H - b.top) / (H + b.height)) * 2 - 1; // -1 entering, +1 leaving
       el!.style.transform = reduce ? '' : `rotateY(${-t * deg}deg) rotateX(${t * 5}deg) translateY(${t * -24}px)`;
-    });
-    tiles.forEach((el) => {
-      const b = el.getBoundingClientRect();
-      const t = clamp((H - b.top) / (H + b.height)) * 2 - 1;
-      el.style.transform = reduce ? '' : `translateY(${t * -H * Number(el.dataset.par)}px)`;
     });
   }
 
