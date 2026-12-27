@@ -12,7 +12,6 @@ img{max-width:100%}
   --fg:#f5f5f7;
   --dim:#8e8e95;
   --mute:#56575d;
-  --dj-a:#a2399a; --dj-b:#3f8f99; --dj-c:#2a4fb0; --dj-d:#c2443f;
   --mint:#9fdccb; --rose:#efb2da; --sky:#9db3f0;
   --sea:#0d5a68; --navy:#071d3d;
   --display:var(--font-inter-tight),"SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
@@ -146,24 +145,17 @@ section{padding-block:140px}
 }
 
 /* ---------- DJ ---------- */
-.dj{position:relative;overflow:hidden;isolation:isolate;border-radius:44px;margin-inline:max(12px,env(safe-area-inset-left,0px));
-  background:linear-gradient(170deg,var(--dj-d) 0%,#9c3c6c 26%,#5b469c 52%,var(--dj-c) 78%,#22337a 100%)}
-.dj::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 50% at 80% 10%,rgba(255,170,90,.35),transparent 70%),radial-gradient(50% 50% at 10% 90%,rgba(40,160,200,.35),transparent 70%)}
-.dj .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
-.dj .chip{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:rgba(255,255,255,.88)}
-.dj .chip svg{width:22px;height:22px}
-.dj .head h2{margin-top:22px}
-.dj .head h2 .dim{display:block;color:rgba(255,255,255,.62)}
-.dj .head p{color:rgba(255,255,255,.8)}
-.dj .line{margin-top:40px;font-size:clamp(22px,2.5vw,29px);font-weight:650;line-height:1.3;letter-spacing:-.02em;max-width:560px;min-height:4.2em}
-.dj .line .src{display:block;font-size:15px;font-weight:600;letter-spacing:0;color:rgba(255,255,255,.62);margin-bottom:10px}
-.dj .line .caret{display:inline-block;width:2px;height:.9em;background:#fff;margin-left:3px;vertical-align:-2px;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.dj .facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
-.dj .facts span{padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.18);font-size:14px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
-.dj .visual{position:relative;display:flex;justify-content:center;perspective:1200px}
-.dj .visual canvas{position:absolute;width:clamp(540px,115%,640px);aspect-ratio:1;left:50%;top:50%;transform:translate(-50%,-50%);z-index:-1;opacity:.9}
-@media (max-width:860px){.dj .grid{grid-template-columns:1fr}.dj{border-radius:32px}}
+/* the banner from the app's home screen: --u is one of the app's dp */
+.dj-banner{--u:clamp(.8px,calc((100vw - 40px)/360),2px);position:relative;isolation:isolate;overflow:hidden;height:calc(var(--u)*196);margin-top:64px;border-radius:calc(var(--u)*28);background:#5b469c}
+.dj-banner .mesh{position:absolute;inset:0;z-index:-1;width:100%;height:100%}
+.dj-banner .ring{position:absolute;z-index:-1;left:50%;top:calc(var(--u)*-34);width:calc(var(--u)*210);height:calc(var(--u)*210);transform:translateX(-50%);
+  -webkit-mask-image:linear-gradient(#000 34.9%,transparent 83.4%);mask-image:linear-gradient(#000 34.9%,transparent 83.4%)}
+.dj-banner::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 45%,rgba(0,0,0,.32))}
+.dj-banner p{position:absolute;left:calc(var(--u)*20);right:calc(var(--u)*20);bottom:calc(var(--u)*20);font-size:calc(var(--u)*24);font-weight:800;line-height:1.25;letter-spacing:-.02em;color:#fff}
+.dj-banner span{display:inline-block;opacity:0;transform:translateY(calc(var(--u)*10));transition:opacity .35s ease-out,transform .35s ease-out}
+.dj-banner span.in{opacity:1;transform:none}
+.dj .visual{display:flex;justify-content:center;margin-top:72px;perspective:1200px}
+@media (max-width:700px){.dj-banner{margin-top:40px}.dj .visual{margin-top:48px}}
 
 /* ---------- live lyrics ---------- */
 .lyrics{position:relative;isolation:isolate;overflow:clip}

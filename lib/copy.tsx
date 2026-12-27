@@ -59,10 +59,8 @@ const es = {
     ],
   },
   dj: {
-    h2a: 'Tu música ya tiene DJ.',
-    h2b: 'Y habla español.',
-    lede: 'Para cuando no sabes qué poner: el DJ arma sets con tu propia música y te explica con voz por qué suenan. Entiende lo que le pides con tus palabras —artistas, canciones, épocas, lo que quieres dejar fuera—, funciona aunque apenas hayas escuchado nada y retoma donde lo dejaste si cierras la app.',
-    chips: ['Habla español o inglés', 'Pídele con tus palabras', 'Rescata canciones olvidadas'],
+    h2a: 'Tu propio DJ.',
+    h2b: 'Para cuando no sabes qué poner',
     alt: 'Pantalla de Auden DJ hablando en español',
   },
   lyrics: {
@@ -145,11 +143,15 @@ const es = {
   js: {
     play: 'Reproducir',
     pause: 'Pausar',
+    /** The app's own dj_line_1 to dj_line_6. */
     djLines: [
-      ['español.zip', 'Qué horas. Bueno, que la música te haga compañía. De español.zip, tu playlist, va un poco. Empieza DANCE CRIP, la de Trueno.'],
-      ['Para la noche', 'Llevas tres días volviendo a lo mismo, así que hoy bajamos el ritmo. Arrancamos con algo que guardaste hace tiempo y casi no pones.'],
-      ['Feeling Blue', 'Esto va para cuando no quieres hablar con nadie. Canciones tristes, pero de las buenas. Primero, una que ya te sabes de memoria.'],
-    ] as [string, string][],
+      'Listo para escuchar',
+      '¿Qué tal? Ya tengo tu mix listo',
+      'Hoy toca lo que más te gusta',
+      'Con un par de sorpresas',
+      'Dale play cuando quieras',
+      'Yo me encargo del resto',
+    ],
   },
 };
 
@@ -206,10 +208,8 @@ const en: Copy = {
     ],
   },
   dj: {
-    h2a: 'Your music already has a DJ.',
-    h2b: 'And it talks.',
-    lede: 'For when you don’t know what to play: the DJ builds sets from your own music and tells you, out loud, why they sound the way they do. It understands what you ask in your own words — artists, songs, eras, what to leave out — works even if you have hardly listened to anything yet, and picks up where it was if you close the app.',
-    chips: ['Speaks English or Spanish', 'Ask in your own words', 'Rediscover forgotten songs'],
+    h2a: 'Your own DJ.',
+    h2b: 'For when you don’t know what to play',
     alt: 'Auden DJ screen, speaking out loud',
   },
   lyrics: {
@@ -292,10 +292,14 @@ const en: Copy = {
   js: {
     play: 'Play',
     pause: 'Pause',
+    /** The app's own dj_line_1 to dj_line_6. */
     djLines: [
-      ['español.zip', 'Look at the time. Let the music keep you company. A bit of español.zip, your playlist, starting with DANCE CRIP by Trueno.'],
-      ['For tonight', 'You’ve gone back to the same thing for three days, so today we slow it down. We’ll start with something you saved a while ago and hardly ever play.'],
-      ['Feeling Blue', 'This one’s for when you don’t feel like talking to anyone. Sad songs, but the good kind. First, one you already know by heart.'],
+      'Ready to listen',
+      'Hey! I’ve got your mix ready',
+      'Today it’s what you love most',
+      'With a couple of surprises',
+      'Hit play whenever you like',
+      'I’ll take care of the rest',
     ],
   },
 };
