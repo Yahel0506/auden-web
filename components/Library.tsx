@@ -10,7 +10,7 @@ export default function Library({ t }: { t: Copy }) {
           <p>{l.lede}</p>
         </div>
         <div className="bento">
-          <div className="tile slab span2 spot" data-par="0.04">
+          <div className="tile slab span2" data-par="0.04">
             <h3>{l.spotifyTitle}</h3>
             <p>{l.spotifyText}</p>
             <div className="sync"><i>♥</i><span><b>{l.syncTitle}</b>{l.syncText}</span></div>
