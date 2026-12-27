@@ -24,7 +24,6 @@ Node 20 or newer.
 | `app/get/[file]/route.ts` | Fixed links to the newest Auden Desktop installers |
 | `components/Interactions.tsx` | Client component that starts the animations |
 | `lib/scene.ts` | Scroll choreography: hero fan, sticky tour phone, parallax |
-| `lib/orb.ts` | The ring over the downloads, on every `canvas[data-orb]` |
 | `lib/djBanner.ts` | The app's DJ banner: its mesh, its ring and its lines |
 | `lib/lyrics.ts` | The synced-lyrics panel, rebuilt from the app's `PlayerLyrics.kt` / `LyricLine.kt` constants |
 | `public/icons/` | The services' official artwork and BitChord's logo |

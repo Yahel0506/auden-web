@@ -12,9 +12,7 @@ export default function Download({ t }: { t: Copy }) {
   return (
     <section className="download" id={t.ids.download}>
       <div className="wrap">
-        <div className="orbwrap"><canvas data-orb="bright" aria-hidden="true" /></div>
         <h2>{d.h2}</h2>
-        <p className="lede">{d.lede}</p>
         <div className="blocks">
           <div className="block slab">
             <h3><svg aria-hidden="true"><use href="#android" /></svg>Android</h3>

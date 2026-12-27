@@ -97,8 +97,7 @@ const es = {
     ],
   },
   download: {
-    h2: 'Llévatelo.',
-    lede: 'Siempre la última versión publicada, directa desde GitHub Releases. Después, la app te avisa sola cuando sale otra.',
+    h2: 'Pruébalo.',
     android: [
       { name: 'APK universal', text: 'Para cualquier teléfono o tablet' },
       { name: 'Android TV', text: 'Para Google TV y Android TV' },
@@ -246,8 +245,7 @@ const en: Copy = {
     ],
   },
   download: {
-    h2: 'Take it with you.',
-    lede: 'Always the latest release, straight from GitHub Releases. After that, the app lets you know on its own when a new one is out.',
+    h2: 'Try it.',
     android: [
       { name: 'Universal APK', text: 'For any phone or tablet' },
       { name: 'Android TV', text: 'For Google TV and Android TV' },

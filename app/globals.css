@@ -232,11 +232,8 @@ section{padding-block:140px}
 @media (max-width:480px){.plats{grid-template-columns:1fr}}
 
 /* ---------- download ---------- */
-.download{position:relative;isolation:isolate;text-align:center;overflow:hidden}
-.download .orbwrap{width:min(300px,70vw);aspect-ratio:1;margin:0 auto -10px}
-.download .orbwrap canvas{width:100%;height:100%}
+.download{padding-top:110px;text-align:center}
 .download h2{font-size:clamp(48px,8vw,110px)}
-.download .lede{margin:20px auto 0;max-width:560px;color:var(--dim);font-size:19px}
 .blocks{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:880px;margin:48px auto 0;text-align:left}
 .block{padding:26px 14px 14px;display:grid;gap:8px;align-content:start;min-width:0}
 .block > h3{display:flex;align-items:center;gap:12px;font-size:25px;letter-spacing:-.03em;padding:0 16px 12px}
